@@ -1,0 +1,69 @@
+name: lumio
+description: Futuristic mobile media player — Feel the sound. See the light.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── State Management ──────────────────────────────
+  flutter_riverpod: ^2.5.1
+
+  # ── Audio Playback ────────────────────────────────
+  just_audio: ^0.9.39
+  just_audio_background: ^0.0.1-beta.12
+  audio_session: ^0.1.21
+
+  # ── Navigation ────────────────────────────────────
+  go_router: ^14.2.0
+
+  # ── Local Storage ────────────────────────────────
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.2
+
+  # ── Media / File Access ───────────────────────────
+  permission_handler: ^11.3.1
+  file_picker: ^8.1.2
+  on_audio_query: ^2.9.0
+
+  # ── Networking ────────────────────────────────────
+  dio: ^5.7.0
+
+  # ── Auth ──────────────────────────────────────────
+  flutter_appauth: ^8.0.1
+  flutter_secure_storage: ^9.2.2
+
+  # ── UI & Animation ────────────────────────────────
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.0
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  palette_generator: ^0.3.3+3
+
+  # ── Spotify SDK ───────────────────────────────────
+  spotify_sdk: ^2.3.0
+
+  # ── YouTube ───────────────────────────────────────
+  youtube_player_flutter: ^9.1.1
+  youtube_explode_dart: ^2.2.0
+
+  # ── Utilities ────────────────────────────────────
+  equatable: ^2.0.5
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.12
+
+dependency_overrides:
+  dio: ^5.7.0
+
+flutter:
+  uses-material-design: true
+
